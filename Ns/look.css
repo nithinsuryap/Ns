@@ -1,0 +1,11 @@
+body {
+  animation: fadeIn 2.5s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+#gallery {
+  animation: slideIn 0.5s ease-out;
+}
